@@ -1,0 +1,115 @@
+:root {
+  --brand-dark: #17324d;
+  --brand-mid: #2f6f73;
+  --brand-light: #f5f8fa;
+  --brand-accent: #d8b46a;
+  --text-main: #1f2933;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text-main);
+  background-color: #ffffff;
+}
+
+.navbar {
+  background-color: var(--brand-dark);
+}
+
+.navbar-brand,
+.nav-link {
+  color: #ffffff !important;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: var(--brand-accent) !important;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--brand-dark), var(--brand-mid));
+  color: #ffffff;
+  padding: 5rem 0;
+}
+
+.hero .btn-primary,
+.btn-primary {
+  background-color: var(--brand-mid);
+  border-color: var(--brand-mid);
+}
+
+.hero .btn-primary:hover,
+.btn-primary:hover {
+  background-color: var(--brand-dark);
+  border-color: var(--brand-dark);
+}
+
+.section-light {
+  background-color: var(--brand-light);
+}
+
+.page-header {
+  background-color: var(--brand-light);
+  border-bottom: 1px solid #dce3e8;
+  padding: 3rem 0;
+}
+
+.card {
+  border: 1px solid #dce3e8;
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.04);
+}
+
+.badge-skill {
+  background-color: var(--brand-dark);
+  color: #ffffff;
+  margin: 0.25rem;
+  padding: 0.65rem 0.85rem;
+}
+
+footer {
+  background-color: var(--brand-dark);
+  color: #ffffff;
+  padding: 1.5rem 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  width: auto;
+  height: auto;
+  padding: 0.75rem;
+  background: #ffffff;
+  color: #000000;
+  z-index: 1000;
+}
+
+.project-img {
+  height: 180px;
+  object-fit: cover;
+  background-color: var(--brand-light);
+}
+
+.placeholder-box {
+  min-height: 180px;
+  background: repeating-linear-gradient(
+    45deg,
+    #eef3f5,
+    #eef3f5 10px,
+    #e0e8ec 10px,
+    #e0e8ec 20px
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-dark);
+  font-weight: bold;
+}
